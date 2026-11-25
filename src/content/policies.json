@@ -1,0 +1,116 @@
+{
+ "privacy": [
+  [
+   "Privacy Policy",
+   "DC • Effective 13 November 2026\nContact: theeasterncult@gmail.com\nSupport: +91 7305240210 / +91 8754020131"
+  ],
+  [
+   "What DC does",
+   "DC connects property owners and authorised representatives with people looking for homes, shared accommodation, commercial spaces and plots. This policy covers the DC mobile app and its account-support process."
+  ],
+  [
+   "Information you provide",
+   "We process your mobile number and verification credentials for account access; optional profile name and city; property descriptions, prices, amenities, photos and location pins you choose to publish; saved properties and searches; messages, visit requests, service enquiries, reports and support requests. Draft listings remain associated with your account until you publish or delete them. We also store block relationships to enforce your safety choices. Block participants can be aware of restrictions; blocking does not make public listings private."
+  ],
+  [
+   "Location and photos",
+   "Location access is requested when you choose a location feature. Device location can be used to find your city or place a map pin. A pin you confirm for a property is saved and publicly visible. You may use manual locality entry or a nearby landmark instead. We do not request background location. The photo picker provides photos you select for listing upload; the app does not require access to your whole photo library. Do not upload identity documents, private contact information or other people’s photos without permission."
+  ],
+  [
+   "Public and private content",
+   "Published listing details, property photos and selected map pins can be viewed by other users and visitors and may be copied by them. Saved searches and private drafts are restricted to your account. Messages are available to conversation participants; visit information is available to the participants. Your login phone number is never displayed publicly; it is shown only to signed-in members, and only for listings where you turn on calls (see below). Authorised support and infrastructure operators may access data as needed to operate, support or protect the service. Messages are not end-to-end encrypted."
+  ],
+  [
+   "Owner calls, alerts and listing statistics",
+   "When an owner turns on “Let signed-in seekers call me” for a listing, a signed-in member who taps “View phone number” sees the owner’s registered mobile number and first name. Each reveal is recorded, the owner is notified, and a member can reveal at most 25 numbers in 24 hours. Owners can switch any listing to chat-only at any time. DC does not share a seeker’s phone number with the owner. Owners see totals of views by signed-in members, shortlists, chats, visit requests and number reveals for their own listings. If you save a search, we compare new listings against it and notify you in the app. Recently viewed listings and your preferred city are stored on your device. If you allow notifications, we store a device token for your account and send chat, visit and alert notifications through Google Firebase Cloud Messaging; the token is removed when you sign out. “Use my current location” reads your location on your phone only to find your Chennai area; DC does not store your GPS position."
+  ],
+  [
+   "How information is used",
+   "We use information to authenticate accounts, display and search listings, enable messages and visit requests, save your preferences, handle enquiries and complaints, prevent misuse and maintain the service. DC currently does not process rental payments or purchases and does not include advertising or advertising-ID tracking."
+  ],
+  [
+   "Service providers and external apps",
+   "Supabase provides authentication, database, image storage and realtime communication. Fast2SMS and telecom providers process phone numbers and verification messages for OTP delivery. Google Maps, when configured, processes map requests and may collect device/network information under Google’s policies. Device geocoding services process address/location searches. These services can receive IP addresses, request metadata and diagnostic logs. Data may be processed outside your country according to provider infrastructure and contracts. External map, sharing, phone and email apps operate under their own privacy policies. We do not sell your personal information."
+  ],
+  [
+   "Security",
+   "Network requests use HTTPS where supported by the integrated services. Supabase access rules restrict account data and conversations. Access controls cannot prevent recipients from copying content you share, and no system is completely secure. Never share an OTP or send payment based only on a listing."
+  ],
+  [
+   "Retention and deletion",
+   "Account data is retained while needed to provide the service, maintain your listings and handle requests. You can edit listings, remove saved items and delete drafts. To delete your account and associated data, use Account → Delete account or email theeasterncult@gmail.com with the subject “DC account deletion” and your registered mobile number. You do not need to reinstall the app. We may verify control of that number before processing; never send an OTP, password or identity document by email. Support processes requests manually and will tell you the expected completion date. Deletion covers your profile, listings, stored property photos, drafts, saved items, messages and linked requests in our active systems. Limited records may be retained where necessary for an unresolved complaint, fraud prevention or a legal obligation; we will explain the category and reason when applicable. Provider backups and operational logs expire under provider retention schedules and may not be immediately erased. Copies already shared or independently saved by other people are outside our direct control."
+  ],
+  [
+   "Your choices and questions",
+   "You can browse without signing in, deny optional device permissions, use manual location entry, edit your information and request correction or deletion through support. Contact theeasterncult@gmail.com for privacy questions or complaints. We may update this policy as features or data practices change and will update the effective date."
+  ],
+  [
+   "Age suitability",
+   "DC is intended for adults aged 18 and over. It is not directed at children. If you believe a child has provided personal data, contact us so we can investigate and take appropriate action."
+  ]
+ ],
+ "terms": [
+  [
+   "Terms & Conditions",
+   "DC • Effective 13 November 2026\nContact: theeasterncult@gmail.com\nSupport: +91 7305240210 / +91 8754020131"
+  ],
+  [
+   "Acceptance and eligibility",
+   "By creating an account or posting content, you agree to these Terms. You must be at least 18 and have authority to enter the arrangements you make. If you do not agree, do not create an account or post content. The Privacy Policy explains our data practices."
+  ],
+  [
+   "Our role",
+   "DC provides a platform for property discovery and direct communication. DC is not the owner, broker, legal adviser or party to a rental or sale agreement between users. Listings, identity, ownership, approvals and availability are owner-submitted and are not independently verified. Inspect the property and relevant documents yourself and obtain professional advice when appropriate."
+  ],
+  [
+   "Accounts and security",
+   "Use a mobile number you control. Keep verification codes private and notify support about unauthorised access. You are responsible for information and actions submitted through your account. Do not impersonate another person or evade restrictions."
+  ],
+  [
+   "Listing and community rules",
+   "Only owners or authorised representatives may post. Listings must be accurate, lawful, current and offered without brokerage through this owner-listing service. Do not post scams, misleading prices, duplicate spam, unlawful housing offers, forged documents, illegal services, sexual or violent material, threats, harassment, hate speech, discriminatory abuse or other people’s personal information. You must have permission to publish photos and text. Do not use messages for spam, fraud or unwanted contact. Users must comply with applicable laws when advertising or selecting tenants or buyers. Phone numbers revealed in the app may be used only to enquire about that listing; collecting, reselling or sending unsolicited marketing to them is prohibited and may lead to account suspension."
+  ],
+  [
+   "Content permission",
+   "You retain rights in your content. You grant DC a non-exclusive permission to host, display, format and distribute that content as necessary to operate and promote your listing within the service. You are responsible for securing rights and consent. Removal from DC cannot remove copies another user already saved. You can also report a conversation, block a user from a listing or chat, and unblock them in Account → Blocked users. Blocks restrict new messages and visit requests between the pair; existing visits can still be cancelled."
+  ],
+  [
+   "Reporting and moderation",
+   "Use Report listing or Help & support to report misleading listings, abuse or unlawful content. Contact theeasterncult@gmail.com for urgent complaints or rights concerns. We may investigate, remove content, restrict access or suspend accounts for violations, fraud, safety risks or legal requirements. You may contact support to ask for review of a moderation decision. Do not treat support as an emergency service."
+  ],
+  [
+   "Transactions and service enquiries",
+   "DC currently does not collect rent, sale payments or booking deposits. Any agreement or payment outside the app is between the relevant parties. A visit request is not a confirmed appointment until the owner accepts. Home-service forms are enquiries; availability, price and fulfilment must be separately agreed with the provider. Do not pay an unverified person merely because a listing appears in the app."
+  ],
+  [
+   "Availability and responsibility",
+   "We work to maintain the service but do not promise uninterrupted access, successful matching, transaction outcomes or the accuracy of user content. To the extent permitted by applicable law, DC is not responsible for losses caused by misleading user listings, third-party services or arrangements made between users. Nothing in these Terms excludes rights or liabilities that cannot lawfully be excluded."
+  ],
+  [
+   "Closing your account",
+   "You can request account and associated-data deletion from Account → Delete account or by emailing theeasterncult@gmail.com. The Privacy Policy explains verification, processing and limited retention. Ending your account does not cancel an agreement you independently entered with another person."
+  ],
+  [
+   "Changes and disputes",
+   "We may update these Terms and display a new effective date. Material changes will be communicated through available app/support channels when appropriate. Contact support first about a dispute so we can try to resolve it. Applicable mandatory consumer and other legal rights remain unaffected."
+  ]
+ ],
+ "delete": [
+  [
+   "Delete your DC account",
+   "You can request account deletion without reinstalling DC."
+  ],
+  [
+   "Send a request",
+   "Email theeasterncult@gmail.com with subject “DC account deletion”. Include the mobile number registered with DC. Alternatively open DC → Account → Delete account to submit a request. Support phone numbers: +91 7305240210 and +91 8754020131."
+  ],
+  [
+   "What happens next",
+   "Support will verify that you control the account, confirm the scope of the request and tell you the expected completion date. Never send an OTP or password in an email. Requests are processed manually; this is a deletion request, not an instant erase button."
+  ],
+  [
+   "Data covered",
+   "Your account/profile, listings and property photos, drafts, saved homes/searches, messages and linked visit/enquiry/support records in active systems are included. Limited records required for unresolved complaints, fraud prevention or legal obligations may be retained, with the category and reason explained to you. Provider logs/backups expire under their own retention schedules. Copies saved independently by other users are outside our control. See the Privacy Policy for more information."
+  ]
+ ]
+}
